@@ -8,7 +8,7 @@ All sites are deployed from the https://github.com/Seshat-Global-History-Databan
 |------|--------|-------------|----------------|-----|--------|---------------|--------|-----------------|-------|
 | Live site | Active | CSH | AWS | https://seshat-db.com/ | Majid Benam | Manual setup | Qing | Production | Deployed from the original https://github.com/MajidBenam/seshat repo |
 | Staging site | Active | CSH | AWS | https://seshatdata.com/ | Majid Benam, Ed Chalstrey, Kalle Westerling | Manual setup | dev | Production | |
-| Development site 1 | Active | Turing | Azure | http://51.141.239.61:8000/ | Ed Chalstrey | Pulumi | | Local | [PR open for this feature](https://github.com/Seshat-Global-History-Databank/seshat/pull/43) |
+| Development site 1 | Active | Turing | Azure | http://51.141.239.61:8000/ | Ed Chalstrey | Pulumi | | Local | Currently switched off |
 
 
 Other Seshat websites
